@@ -1,0 +1,3 @@
+docker-compose up --scale app=10 --build -d 
+node test-docker.js   
+node test-docker.js   
